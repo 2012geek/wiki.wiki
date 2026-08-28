@@ -77,6 +77,9 @@ docker run -d \
   }
 }
 ```
+配置样例参考：
+<img width="1362" height="714" alt="image" src="https://github.com/user-attachments/assets/9bd88387-e807-4f00-8b10-bbd3b5a25c60" />
+
 
 ### 3. 本地客户端代理分流优化（Clash / Mihomo）
 为避免本地代理工具对 Tailscale 的 HTTPS 流量或 DERP 握手造成中间人劫持或 DNS 污染，必须在配置文件中加入严格的直连规则 ：
@@ -98,6 +101,10 @@ rules:
 fake-ip-filter:
   - 'my.domain.cn'
 ```
+
+配置成功后， ping结果参考如下：
+<img width="990" height="488" alt="image" src="https://github.com/user-attachments/assets/dd465891-7d33-4779-8238-907150c81bf5" />
+
 
 ---
 
@@ -136,6 +143,7 @@ fake-ip-filter:
 * **检查 Tailscale 节点连接状态与当前中继** ：
   ```bash
   tailscale status
+  tailscale netcheck
   ```
 * **测试点对点或中继延迟** ：
   ```bash
