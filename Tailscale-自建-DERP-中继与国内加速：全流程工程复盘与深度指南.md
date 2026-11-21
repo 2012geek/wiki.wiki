@@ -1,3 +1,4 @@
+202611推荐新方案peer-relay(官方实现-稳定可靠)： https://tailscale.com/docs/features/peer-relay
 
 
 本文档系统梳理了在复杂国内网络环境下自建 Tailscale 节点的全过程。内容涵盖从前置的域名与 IP 准备、TLS 证书的实际获取与目录挂载、基础架构设计、运营商端口阻断的底层理论剖析、代理客户端（Clash）流量冲突的排查，到最终实现本土 ~60ms 极速中继的完整配置。
