@@ -32,5 +32,5 @@ Fig. 1: (left) when only the navigation app is running, and (right) when an obje
 #  小结
 * 发表了系列的文章， 从25年开始：https://ldos.utexas.edu/publications
 * 研究人员背景信息：LDOS 团队（Learning Directed Operating System Expedition）是由美国国家科学基金会（NSF）资助的旗舰级科研联盟，其研究资源由顶尖高校联合体、产业界咨询委员会、开源技术栈及系统级数据集共同支撑：四所顶尖系统强校联合。 团队由得克萨斯大学奥斯汀分校（UT Austin）领衔，联合宾夕法尼亚大学（UPenn）、威斯康星大学麦迪逊分校（UW-Madison）以及伊利诺伊大学厄巴纳-香槟分校（UIUC）的跨学科教授（涵盖系统、网络、机器学习、形式化验证及安全领域）、博士后及近百名硕博和本科生共同推进
-3、 项目周期： LDOS 团队（Learning Directed Operating System Expedition）的项目周期为 2024 年至 2029 年，于 2024 年下半年正式启动。
-4、 github开源仓库：https://github.com/ldos-project
+* 项目周期： LDOS 团队（Learning Directed Operating System Expedition）的项目周期为 2024 年至 2029 年，于 2024 年下半年正式启动。
+* github开源仓库：https://github.com/ldos-project
