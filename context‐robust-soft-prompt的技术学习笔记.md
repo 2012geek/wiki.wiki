@@ -11,3 +11,11 @@
 
 # 小结
 1、 历史2021年就开始， 2024年演进， 现在的模型是否都搞完了呢？ 
+
+# 2026年论文：[Composable Soft-Prompt Distillation of RL
+Experts: Toward Continual Post-Training](https://arxiv.org/pdf/2611.27376)
+
+## 小结
+1、 
+
+ 
