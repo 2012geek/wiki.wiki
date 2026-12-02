@@ -12,8 +12,22 @@
 # 小结
 1、 历史2021年就开始， 2024年演进， 现在的模型是否都搞完了呢？ 
 
-# 2026年论文：[Composable Soft-Prompt Distillation of RL
-Experts: Toward Continual Post-Training](https://arxiv.org/pdf/2611.27376)
+# 2026年论文：[Composable Soft-Prompt Distillation of RLExperts: Toward Continual Post-Training](https://arxiv.org/pdf/2611.27376)
+
+## 场景和挑战
+1、有一个基模
+2、不同的场景，如数学，coding ，会针对这个基模型进行RL
+3、不提供场景强化的模型，需要进行合并
+4、合并的过程就会持续发生
+
+立项的场景是：
+1、模型可以获得领域的增益
+2、相互的领域不要相互影响
+3、每个领域的更新应该只要影响自己，而不要影响其它领域
+简单点： 就是以前每个领域需要持续适配，现在可以做成可插拔的
+ 
+
+## 解决思路
 
 ## 小结
 1、 
