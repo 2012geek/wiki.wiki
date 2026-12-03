@@ -30,9 +30,10 @@
  
 
 ## 解决思路
+通过一个可组合的soft prompt， 然后能够激活RL对应的水平，对应了LoRA等一些效果，基本相当
 
 ## 小结
-1、 
+1、 解决的是可持续后训练的问题，基于前人的soft promt的基础上，主要解决了sfot propt的可组合问题，不需要联合后训练
 
 ## 常翔宇的论文：[CSRP](https://github.com/xchang1121/CRSP/blob/main/docs/paper_zh.md)
 
