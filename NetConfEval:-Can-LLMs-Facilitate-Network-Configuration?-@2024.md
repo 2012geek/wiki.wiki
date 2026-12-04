@@ -49,7 +49,7 @@ Requirements:
 an example of such complex conflicts is when a requirement specifies s1 to reach h2 through s2 while another requirement prevents s2 from reaching h2  
 
 ## 用例的验证设计
-1、 由于用例就是通过 formal specification format 反向生成的，那么就可以直接对比对应的结果， json节点匹配：[代码链接如](https://github.com/RedHatResearch/conext24-NetConfEval/blob/main/netconfeval/common/utils.py#L231)
+1、 由于用例就是通过 formal specification format 反向生成的，那么就可以直接对比对应的结果， json节点匹配：[代码链接](https://github.com/RedHatResearch/conext24-NetConfEval/blob/main/netconfeval/common/utils.py#L231)
 
 # 
 
