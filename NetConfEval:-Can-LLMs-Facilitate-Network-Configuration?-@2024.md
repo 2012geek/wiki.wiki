@@ -4,7 +4,7 @@ https://dl.acm.org/doi/pdf/10.1145/3656296
 
 # 测试用例概述： 3类
 第一类： 将用户需求（自然语言），转换成形式化表达
-第二类： 
+第二类： 依然是同样的用例，输出的方式变成了函数调用
 
 # 第一类：配置命令形式化表达
 
@@ -51,7 +51,13 @@ an example of such complex conflicts is when a requirement specifies s1 to reach
 ## 用例的验证设计
 1、 由于用例就是通过 formal specification format 反向生成的，那么就可以直接对比对应的结果， json节点匹配：[代码链接](https://github.com/RedHatResearch/conext24-NetConfEval/blob/main/netconfeval/common/utils.py#L231)
 
-# 
+# 第二类： 函数调用
+提供一些网络配置工具，如`(𝑖) add_reachability(switch, host), (𝑖𝑖) add_waypoint(switch, host, [waypoints]), and
+(𝑖𝑖𝑖) add_loadbalancing(switch, host). `, 测试大模型，在工具调用上，效果如何
+
+当时不是所有的模型都远程支持function call， 所以作者有一个比较有趣的结论 
+1） 纯文本方式的prompt输出的正确率，高于使用json标准工具调用的正确性（初步猜测： 因为当时模型还没有做function call的增强）
+
 
 # 小结
 1、 
