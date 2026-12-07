@@ -60,7 +60,14 @@ an example of such complex conflicts is when a requirement specifies s1 to reach
 
 用例与第一类的用例是一样，只是不再生成对应的formal specification, 而是直接函数调用
 
-# 第三类：
+# 第三类：开发路由算法代码代码（比如最短路径）
+
+本意是：看模型是否能够E2E生成A到B的的一条路径， 但是当时模型直接生成太挑战了，就使用了一个折中的方法
+
+那就是让模型生成路由算法：如最短路径
+
+主要的经验包括： 有效反馈、以及指令的详细程度等
+
 
 
 # 小结
