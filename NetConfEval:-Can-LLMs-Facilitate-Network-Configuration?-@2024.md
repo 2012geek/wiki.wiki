@@ -58,6 +58,10 @@ an example of such complex conflicts is when a requirement specifies s1 to reach
 当时不是所有的模型都远程支持function call， 所以作者有一个比较有趣的结论 
 1） 纯文本方式的prompt输出的正确率，高于使用json标准工具调用的正确性（初步猜测： 因为当时模型还没有做function call的增强）
 
+用例与第一类的用例是一样，只是不再生成对应的formal specification, 而是直接函数调用
+
+# 第三类：
+
 
 # 小结
 1、 
