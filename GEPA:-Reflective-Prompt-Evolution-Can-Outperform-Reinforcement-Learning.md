@@ -5,8 +5,9 @@
 # 解决思路
 
 # 验证效果
-验证集： HotpotQA IFBench （等一对一测试用例）
-测试效果：相比于GRPO， 效果更高6%,  同时也比前一代的prompt优化算法： MIPROv2 效果好10%+ 
+测试模型： QWEN 3 8B 
+验证集： HotpotQA IFBench （等一对一测试用例）  
+测试效果：相比于GRPO， 效果更高6%,  同时也比前一代的prompt优化算法： MIPROv2 效果好10%+  
 
 
 
